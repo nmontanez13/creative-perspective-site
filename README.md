@@ -61,3 +61,10 @@ Do not add fake testimonials, fake urgency, crossed-out pricing, unsupported gua
 - Header, hero, mid-page, and final CTAs now scroll to the pricing section.
 - The pricing-card CTA is the only main-page CTA that leaves the site and opens the Circle Founding Cohort checkout.
 - Circle checkout: https://creative-perspective.circle.so/checkout/founding-cohort
+
+## 2026-11-03 Waitlist update
+- Converted live enrollment CTAs to Join the Waitlist.
+- Removed the Nov. 2 enrollment countdown and Circle checkout CTA from the main page.
+- Embedded Kit inline form UID 656acd365c in the enrollment section.
+- Positioned next cohort as Q1 2027 without a fixed month/date.
+- Preserved Creative Pilot Rating at /creative-pilot-rating/ and updated its cohort CTA to Join Waitlist.
