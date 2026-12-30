@@ -1,6 +1,6 @@
 // Add live URLs here as they become available.
 const SITE_LINKS={
-  checkout:'https://creative-perspective.circle.so/checkout/founding-cohort', // Circle Founding Cohort checkout
+  checkout:'', // Circle Founding Cohort checkout
   questionnaire:'', // Questionnaire is handled inside Circle
   youtube:'https://www.youtube.com/@Perspective_htx',
   instagram:'https://www.instagram.com/perspective.tx/'

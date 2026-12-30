@@ -1,0 +1,99 @@
+/* TCP typography: official, locally hosted SIL OFL font files. */
+@font-face {
+  font-family: "Special Gothic Expanded One";
+  src: url("/assets/fonts/SpecialGothicExpandedOne-Regular.ttf") format("truetype");
+  font-style: normal; font-weight: 400; font-display: swap;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url("/assets/fonts/Poppins-Light.ttf") format("truetype");
+  font-style: normal; font-weight: 300; font-display: swap;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url("/assets/fonts/Poppins-SemiBold.ttf") format("truetype");
+  font-style: normal; font-weight: 600; font-display: swap;
+}
+:root {
+  --tcp-copy-font: "Poppins", sans-serif;
+  --tcp-display-font: "Special Gothic Expanded One", sans-serif;
+  --sans: var(--tcp-copy-font);
+}
+body, body.hub-page, .hub-footer {
+  font-family: var(--tcp-copy-font);
+  font-weight: 300;
+  font-synthesis: style;
+}
+body h2, body h3, body h4, .hub-page h2, .hub-page h3, .legal-content h1, .legal-content h2, .legal-content h3 {
+  font-family: var(--tcp-copy-font);
+  font-weight: 600;
+  line-height: 1.18;
+  letter-spacing: -.025em;
+}
+body h1, body.hub-page h1 {
+  font-family: var(--tcp-display-font);
+  font-weight: 400;
+  text-transform: uppercase;
+  font-synthesis: none;
+  letter-spacing: .005em;
+  line-height: 1.13;
+  white-space: normal;
+  overflow-wrap: break-word;
+  font-size: clamp(1.9rem, 3.7vw, 3.65rem);
+}
+.hub-brand, .hero-brand, #how .section-head h2 {
+  font-family: var(--tcp-display-font);
+  font-weight: 400;
+  font-synthesis: none;
+  letter-spacing: .018em;
+  text-transform: uppercase;
+}
+.hub-brand { font-size: 13px; line-height: 1.1; }
+.hero-brand { font-size: clamp(1.1rem, 2.1vw, 1.8rem); }
+#how .section-head h2 { font-size: clamp(1.65rem, 3.7vw, 3.5rem); line-height: 1.15; }
+.hub-page .hub-hero-copy h1 {
+  font-size: clamp(1.95rem, 3.65vw, 3.15rem);
+  max-width: 1020px;
+  line-height: 1.12;
+  letter-spacing: .005em;
+}
+.hub-page .hub-subhero h1 { font-size: clamp(1.9rem, 4vw, 3.65rem); }
+.hub-page .hub-scout-hero h1 { font-size: clamp(1.65rem, 3vw, 2.9rem); }
+body .hero h1.hero-head {
+  font-size: clamp(1.85rem, 3.4vw, 2.85rem);
+  letter-spacing: .005em;
+  line-height: 1.15;
+}
+.hero-head .hero-line { white-space: normal; }
+.hero-head .hero-line + .hero-line { margin-top: .06em; }
+.section-head h2, .section-head h2 span, .experience-heading span, .development-heading .development-line, .audience-heading .line, .included-heading span, .final-head span {
+  white-space: normal;
+}
+.hub-page .hub-pillar h3 { font-weight: 600; line-height: 1.2; }
+.brandclose div {
+  font-family: var(--tcp-display-font);
+  font-weight: 400;
+  letter-spacing: .005em;
+  line-height: 1.15;
+}
+button, input, select, textarea { font-family: var(--tcp-copy-font); }
+.hub-links, .hub-nav a:not(.hub-brand), .hub-button, .btn,
+.tcp-kit label, .tcp-kit [data-element="submit"], .tcp-kit .formkit-submit {
+  font-weight: 600;
+}
+.tcp-kit input { font-family: var(--tcp-copy-font) !important; font-weight: 300 !important; }
+.tcp-kit .formkit-submit { font-family: var(--tcp-copy-font) !important; font-weight: 600 !important; }
+.legal-content [data-custom-class="body_text"], .legal-content [data-custom-class="body_text"] * {
+  font-family: var(--tcp-copy-font) !important;
+}
+.legal-content [data-custom-class="heading_1"], .legal-content [data-custom-class="heading_2"] {
+  font-family: var(--tcp-copy-font) !important;
+  font-weight: 600 !important;
+}
+@media(max-width:700px) {
+  .hub-brand { font-size: 10px; letter-spacing: .01em; }
+  .hub-page .hub-hero-copy h1 { font-size: clamp(1.65rem, 6.2vw, 2.25rem); line-height: 1.16; }
+  .hub-page .hub-subhero h1, .hub-page .hub-scout-hero h1 { font-size: clamp(1.65rem, 6vw, 2.4rem); }
+  body .hero h1.hero-head { font-size: clamp(1.6rem, 5.5vw, 2.2rem); }
+  .hub-page h2 { line-height: 1.2; }
+}

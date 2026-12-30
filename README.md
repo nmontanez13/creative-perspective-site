@@ -1,70 +1,11 @@
-# The Creative Perspective
+# The Creative Perspective | 2027 production candidate
+Candidate from approved design review commit 0f4ff39dc88a8eae04461d42ea9eef171808bd53.
+Static Netlify site; publish directory repository root. No build step.
+Nathan approved the release, revised policy wording, and existing video on December 30, 2026. Termly opt-in settings verified on December 30, 2026.
+Analytics uses Termly consent with host gating; validate on the actual domain. Kit native forms (SCOUT df38bb645a; waitlist 656acd365c), fallback hosted forms, and Netlify CPR feedback restored. No checkout or enrollment payment enabled.
+Waitlist site closes at midnight Central Feb 1, 2027; close the hosted Kit form as a separate operation. Branded confirmation redirect in Kit must be switched only after destination is public and verified.
 
-Production repository for **The Creative Perspective — 6-Week Drone Pilot Skill Accelerator**.
+## Release gate
+December 30 consent readiness: all seven selectable regions in Termly have the consent banner enabled, Decline and Preferences buttons enabled, Opt In enabled, Scroll-to-consent disabled, Basic Google Consent Mode. No changes to Termly's domain rules. On the existing production domain, the preference center persisted an analytics-only selection, declined optional cookies, and allowed the existing native waitlist form only following explicit all-category consent. The fallback on the new build avoids requiring any optional consent to sign up. Existing published site did not contain the new GA4 tag. The candidate's 14 substantive pages now have data-tcp-consent-verified="true", with strict production-host and actual analytics consent checks. The private review site and any non-production host do not send Google Analytics data. After publishing, validate actual GA4 requests and Realtime/DebugView before promoting. Rescan the live domain in Termly and confirm cookie categorization. If a production consent problem appears, disable the switch in the candidate or roll back immediately. Do not classify all Kit scripts as essential. Termly is the first external script. The branded hosted form fallback stays visible to visitors with blocked third-party scripts.
 
-## Hosting
-
-Static Netlify deployment. No build command. Publish directory: repository root (`.`).
-
-## Included in this build
-
-- Main landing page
-- Pre-checkout requirements confirmation page (`requirements.html`)
-- Post-payment confirmation / questionnaire handoff page (`thank-you.html`)
-- Privacy Policy
-- Terms and Conditions
-- Refund & Cancellation Policy
-- 404 page
-- Responsive styling and existing page interactions
-
-## Enrollment flow
-
-Landing page → Requirements confirmation → Stripe checkout → Thank-you page → Tally enrollment questionnaire → Circle onboarding
-
-The checkout and questionnaire URLs are intentionally centralized at the top of `main.js`:
-
-```js
-const SITE_LINKS={
-  checkout:'',
-  questionnaire:'',
-  youtube:'',
-  instagram:''
-};
-```
-
-When Stripe is approved, paste the live checkout URL into `checkout`. When the Tally form URL is final, paste it into `questionnaire`.
-
-## Still pending before launch
-
-- Stripe checkout URL
-- Tally questionnaire URL
-- YouTube URL
-- Instagram URL
-- Hero showreel
-- Featured commercial reel / project media
-- GA4 + Termly cookie-consent implementation
-- Final end-to-end checkout test
-
-## Founding Cohort constraints
-
-Do not add fake testimonials, fake urgency, crossed-out pricing, unsupported guarantees, fabricated results, or public student footage without the appropriate permission.
-
-
-## 2026-10-19 Checkout-ready update
-- Requirements gate now routes to Circle Founding Cohort checkout.
-- Creative Pilot Rating added to the main navigation and anchored on-page.
-- Circle handles payment, account creation, and onboarding questionnaire.
-
-
-## October 20 launch-ready updates
-- Embedded the 4-minute YouTube landing-page video: https://youtu.be/4bsxKBu0hgA
-- Header, hero, mid-page, and final CTAs now scroll to the pricing section.
-- The pricing-card CTA is the only main-page CTA that leaves the site and opens the Circle Founding Cohort checkout.
-- Circle checkout: https://creative-perspective.circle.so/checkout/founding-cohort
-
-## 2026-11-03 Waitlist update
-- Converted live enrollment CTAs to Join the Waitlist.
-- Removed the Nov. 2 enrollment countdown and Circle checkout CTA from the main page.
-- Embedded Kit inline form UID 656acd365c in the enrollment section.
-- Positioned next cohort as Q1 2027 without a fixed month/date.
-- Preserved Creative Pilot Rating at /creative-pilot-rating/ and updated its cohort CTA to Join Waitlist.
+The candidate includes the approved revised policy copy, dated December 30, 2026. Review with counsel as appropriate. Nathan approved retaining the existing founding-cohort video as a historical overview until he supplies a revised recording; the page labels the video as a founding-cohort overview and directs viewers to current program details. No production checkout should open until February 1, and only to the waitlist.

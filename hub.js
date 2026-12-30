@@ -1,0 +1,1 @@
+(()=>{const menu=document.querySelector('.hub-menu'),nav=document.querySelector('.hub-links');if(menu&&nav){menu.addEventListener('click',()=>{let open=menu.getAttribute('aria-expanded')==='true';menu.setAttribute('aria-expanded',String(!open));nav.classList.toggle('hub-open',!open);});}})();
